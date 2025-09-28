@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>HTML 5 Boilerplate</title>
+    <link rel="stylesheet" href="game.css">
+  </head>
+  <body>
+    <div class="titleText" id="playerName">
+            Player
+    </div>
+    <div id="gameBody">
+        <div class="menupane" id="debugOptions">
+          <span><p class="menutitle">Debug</p></span>
+          <span ><p class="button">Button1</p></span>
+          <span ><p class="button" id="Auto-Scroll-Toggle">Auto-Scroll Events</p></span>
+        </div>
+        <div class="menupane" id="statsPanel">
+          <span><p class="menutitle">Stats</p></span>
+          <span class="statsText"><p >Fire: </p><p id="fireText"></p></span>
+          <span class="statsText"><p >Wood: </p><p id="woodText"></p></span>
+          <span class="statsText"><p>Food: </p><p id="foodText"></p></span>
+          <span class="statsText"><p>Cloth: </p><p id="clothText"></p></span>
+          <span class="statsText"><p>Traps: </p><p id="trapsText"></p></span>
+          <span class="statsText"><p>Huts: </p><p id="hutCountText"></p></span>
+        </div>
+        <div class="menupane" id="upgradesPanel">
+          <span><p class="button" id="buttonGetCart">Get Cart</p></span>
+        </div>
+        <div class="menupane" id="workerspanel">
+          <span class="workerLine"><p class="statsText">Available Workers: </p><p id="UnassignedText"></p></span>
+          <span class="workerLine"><span class="button" id="removeWoodWorker">-</span><span>Wood Gatherer: </span><span id="woodGathererText">0</span><span class="button" id="addWoodWorker">+</span></span>
+          <span class="workerLine"><p>Hunter</p></span>
+        </div>
+        <div class="menupane" id="actionsPanel">
+          <span><p class="menutitle">Actions</p></span>
+          <span><p class="button">Stoke Flames</p></span>
+          <span><p class="button" id="buttonGetWood">Get Logs: 5sec</p></span>
+          <span><p class="button" id="buttonSetTraps">Set Traps: 2 Wood</p></span>
+          <span><p class="button" id="buttonBuildHut">Build Hut: 20 wood; 10 cloth</p></span>
+        </div>
+        <div class="chatBox">
+          <span><p>This doesnt work yet</p></span>
+        </div>
+        <div class="menupane "id="eventBox">
+          
+        </div>
+
+    </div>
+    <script src="login.js" type="module"></script>
+    
+  </body>
+</html>

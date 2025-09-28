@@ -1,0 +1,17 @@
+export default {
+    'wood_add_false': `Can't add wood yet.`,
+    'wood_add_true': `Added Wood!`,
+    'cart_unlock_true': 'Cart Unlocked! You can now gather wood faster!',
+    'cart_unlock_false': 'Cannot unlock cart at this time... You either already unlocked it or not enough wood. Thank you for contacting customer service.',
+    'trap_add_true': 'Trap set',
+    'trap_add_false':'Cannot set traps... try taking viagra to get more wood',
+    'citizen_added':'A citizen appears in your city ready for work',
+    'food_added':'Traps were checked and found: ',
+    'food_removed': 'Food was taken to feed citizens: ',
+    'cloth_added': 'Traps found ',
+    'hut_build_true':'A hut was added to your village. More citizens may join.',
+    'hut_build_false':'Cannot build hut. Please check your resource count.',
+    'woodworker_add_true':'1 woodworker assigned from village',
+    'wood_worker_gather': 'Wood workers brought home: ',
+    'killed_from_hunger': 'A citizen died from hunger...',
+}

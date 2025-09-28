@@ -1,0 +1,23 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+admin-ui/
+
+# Editors
+.vscode/
+
+# Environment / local
+.env
+.env.*
+
+# Build artifacts (if any)
+dist/
+build/
+
+# Optional project files to ignore (only if you truly want them ignored)
+Dockerfile
+.dockerignore
+nodemon.json
+package-lock.json

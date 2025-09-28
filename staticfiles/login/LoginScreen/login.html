@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Village Town</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+    <div class="main-content" id="main-content">
+        <div class="modalSettings" id="modalSettings">
+            <div class="modalTextBox">
+                <p class="modalText" id="modalText">Test TEXT!!!!!!!!!!!!!!!!!!!!! Oh yeah!!!!!!!!!!</p>
+                <span class="menuItem"><p class="menuText"id="playerNameSettings">Player Name:<input placeholder="playerName" id="playerNameContent" type="text"></input><p class="button" id="changeName">CHANGE</p></span>
+                <p class="button" id="closeModal"> CLOSE </p>
+            </div>
+        </div>
+        <div class="modalSettings" id="modalJoin">
+            <div class="modalTextBox">
+                <p class="modalText" id="modalText">Test TEXT!!!!!!!!!!!!!!!!!!!!! Oh yeah!!!!!!!!!!</p>
+                <span class="menuItem"><p class="menuText">Room Code: <input placeholder="42069" id="roomCode" type="text"></input><p class="button" id="changeRoomCode">CHANGE</p></span>
+                <p class="button" id="joinRoomButton"> Join </p>
+            </div>
+        </div>
+        <h2 class="Heading">LOGIN PAGE</h2>
+        <div class="buttonContainer" id="createDiv">
+            <p class="button" id="createButton">Create Room</p>
+        </div>
+        <div class="buttonContainer" id="joinDiv">
+            <p class="button" id="joinButton">Join Room</p>
+        </div>
+        <div class="buttonContainer" id="settingsButtonDiv">
+            <p class="button" id="settingsButton"><img id="gearIcon" alt="settings" src="../images/gear.svg"></p>
+        </div>
+        <div>
+            <p id="usernameText">Player</p>
+        </div>
+    </div>
+    <div id="lobby">
+        
+    </div>
+    <div id="gameRoom">
+        
+    </div>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="lobby.mjs" type="module"></script>
+    <script src="login.js" type="module"></script>
+
+
+
+</body>
+</html>
